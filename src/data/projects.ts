@@ -28,7 +28,7 @@ export const projects: Project[] = [
       'Admin management for products, pricing, inventory, and orders',
     ],
     tech: ['Python', 'FastAPI', 'Jinja', 'JavaScript', 'PostgreSQL', 'Stripe', 'Render'],
-    screenshot: '/truemerit-storefront.png',
+    screenshot: '/truemerit-storefront-dec-2026.webp',
     liveUrl: 'https://www.truemeritsupply.com/',
     featured: true,
   },
