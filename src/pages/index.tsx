@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { useState } from 'react';
 import { FiArrowRight, FiArrowUpRight, FiCheckCircle, FiExternalLink, FiMail, FiMenu, FiX } from 'react-icons/fi';
 import ProjectCard from '../components/ProjectCard';
+import ProjectShowcase from '../components/ProjectShowcase';
 import SocialRail, { socialLinks } from '../components/SocialRail';
 import ThemeToggle from '../components/ThemeToggle';
 import { projects } from '../data/projects';
@@ -105,7 +106,10 @@ export default function Home() {
           <div className="container">
             <div className="section-top"><div><p className="section-eyebrow"><span className="blue-rule"/> FEATURED PROJECTS</p><h2 id="projects-heading">My <span>work.</span></h2></div><a className="text-action" href="https://github.com/rayjim28" target="_blank" rel="noopener noreferrer">More on GitHub <FiArrowUpRight/></a></div>
             <p className="section-intro">A selection of my software projects, including full-stack applications, authentication, and database work.</p>
-            <div className="projects-grid">{projects.map(project => <ProjectCard project={project} key={project.id} />)}</div>
+            <div className="projects-layout">
+              {projects.filter(project => project.featured).map(project => <ProjectCard project={project} key={project.id} />)}
+              <ProjectShowcase projects={projects.filter(project => !project.featured)} />
+            </div>
           </div>
         </section>
 

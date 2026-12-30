@@ -33,8 +33,24 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: 'signalproof',
+    id: 'datatransfer-studio',
     number: '02',
+    title: 'DataTransfer Studio',
+    category: 'Java desktop document processing · In development',
+    description:
+      'Building a local-first Java desktop application for working with spreadsheet and PDF data. The PDF Cards workspace reviews CSV and Excel records and prepares duplex PDF cards; other workspaces support extraction, templates, and reusable transfer workflows.',
+    highlights: [
+      'PDF Cards workspace for reviewing records and generating duplex forms',
+      'CSV/XLSX mapping, PDF extraction, Excel/PDF templates, and saved workflows',
+      'Separated frontend, middleware, backend, and automated regression tests',
+    ],
+    tech: ['Java', 'Swing', 'PDFBox', 'CSV', 'Excel', 'Maven'],
+    screenshot: '/datatransfer-studio-pdf-cards.webp',
+    repoUrl: 'https://github.com/rayjim28/dataTransfer_studio',
+  },
+  {
+    id: 'signalproof',
+    number: '03',
     title: 'SignalProof',
     category: 'Network monitoring and diagnostics',
     description:
@@ -52,7 +68,7 @@ export const projects: Project[] = [
   },
   {
     id: 'movie-mania',
-    number: '03',
+    number: '04',
     title: 'Movie Mania',
     category: 'Streaming-inspired full-stack movie app',
     description:
@@ -70,7 +86,7 @@ export const projects: Project[] = [
   },
   {
     id: 'budget-manager',
-    number: '04',
+    number: '05',
     title: 'BudgetWise',
     category: 'Full-stack personal finance dashboard',
     description:
