@@ -46,7 +46,6 @@ export const projects: Project[] = [
     ],
     tech: ['Java', 'Swing', 'PDFBox', 'CSV', 'Excel', 'Maven'],
     screenshot: '/datatransfer-studio-pdf-cards.webp',
-    repoUrl: 'https://github.com/rayjim28/dataTransfer_studio',
   },
   {
     id: 'signalproof',
